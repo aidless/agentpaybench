@@ -402,3 +402,7 @@ def e8(ctx):
   但鉴权、真实支付/退款、webhook 实投递仍需要 `yrp_live_` 商户 key。拿到测试
   key 后按 `RELEASE.md` 里的沙箱清单跑一次即可，不要用生产 key。
 - 发布：本地尚无独立 git 仓库/远端，`RELEASE.md` 只给步骤；建远端与推送需要明确授权。
+
+## 更多
+
+这只是其中一件。其余项目（含每个数字的落盘来源与复现命令）在 [AI Agent 求职作品集](https://wanxiangapp.xyz/portfolio/) 里。
