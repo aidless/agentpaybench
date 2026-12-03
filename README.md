@@ -1,5 +1,9 @@
 # AgentPayBench
 
+[![ci](https://github.com/aidless/agentpaybench/actions/workflows/ci.yml/badge.svg)](https://github.com/aidless/agentpaybench/actions/workflows/ci.yml)
+[![python](https://img.shields.io/badge/python-3.10%2B-blue.svg)](pyproject.toml)
+[![license](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+
 面向「Agent 自主付费」场景的契约基准 + 可运行 harness：20 个服务端场景、
 7 个客户端守卫与 webhook 管理面场景、2 条限速检查，外加对照**官方公开
 OpenAPI 1.1.2 规范**的响应契约检查、1 万步不变量 fuzz 与真实模型注入矩阵。
