@@ -10,6 +10,7 @@ concurrency:
 
 jobs:
   python:
+    timeout-minutes: 30
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
@@ -40,6 +41,7 @@ jobs:
         run: python runner.py --json /tmp/report.json
 
   sdk:
+    timeout-minutes: 30
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
