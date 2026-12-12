@@ -251,7 +251,7 @@ OPCPAY_SDK=/path/to/opcpay/index.mjs node sdk_conformance.mjs
 实测（opcpay 0.3.5）：`SDK CONFORMANCE OK`（19/19）。把 SDK 的 `access` 默认 amount
 改成 2 后，`access defaults amount to 1` 立即失败——探针不是空转。
 
-> 本机 checkout 路径含字面反斜杠（`F:\deepseek`），Node ESM 会拒绝该路径；
+> 本机 checkout 路径含字面反斜杠（`<workspace-root>`），Node ESM 会拒绝该路径；
 > 把脚本复制到 `/tmp` 再跑即可，脚本本身不依赖工作区相对路径。
 
 ## 运行
